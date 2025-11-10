@@ -1,0 +1,11 @@
+Index,CategoryName,DepenseType
+1,Marketing,Operational
+2,R&D,Capital
+3,HR,Operational
+4,IT,Capital
+5,Sales,Operational
+6,Production,Operational
+7,Strategic Projects,Capital
+8,Finance,Operational
+9,Communication,Operational
+10,Advertising,Operational

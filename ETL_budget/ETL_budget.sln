@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "ETL_budget", "ETL_budget\ETL_budget.dtproj", "{3DE3CB3A-4B9B-3D9B-9303-898408BAA9CF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3DE3CB3A-4B9B-3D9B-9303-898408BAA9CF}.Development|Default.ActiveCfg = Development
+		{3DE3CB3A-4B9B-3D9B-9303-898408BAA9CF}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1F77316A-AE4D-4884-B673-7D1EA744D7DA}
+	EndGlobalSection
+EndGlobal

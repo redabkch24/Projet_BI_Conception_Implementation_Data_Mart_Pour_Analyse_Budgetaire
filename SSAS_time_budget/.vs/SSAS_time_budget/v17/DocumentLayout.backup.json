@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\visual studio project\\SSAS_time_budget\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8CB1A340-0286-DD37-77DC-626918C91960}|SSAS_time_budget\\SSAS_time_budget.dwproj|C:\\Users\\user\\Desktop\\visual studio project\\SSAS_time_budget\\SSAS_time_budget\\DimTime.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{8CB1A340-0286-DD37-77DC-626918C91960}|SSAS_time_budget\\SSAS_time_budget.dwproj|solutionrelative:SSAS_time_budget\\DimTime.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DimTime.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual studio project\\SSAS_time_budget\\SSAS_time_budget\\DimTime.dim",
+              "RelativeDocumentMoniker": "SSAS_time_budget\\DimTime.dim",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual studio project\\SSAS_time_budget\\SSAS_time_budget\\DimTime.dim [Design]",
+              "RelativeToolTip": "SSAS_time_budget\\DimTime.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-25T11:37:04.891Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

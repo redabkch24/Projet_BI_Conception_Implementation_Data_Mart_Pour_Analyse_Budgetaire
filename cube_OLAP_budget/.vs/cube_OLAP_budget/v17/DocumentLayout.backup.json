@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\visual studio project\\cube_OLAP_budget\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0088D151-EFDB-A5EA-558D-9AC34257AE69}|cube_OLAP_budget\\cube_OLAP_budget.dwproj|C:\\Users\\user\\Desktop\\visual studio project\\cube_OLAP_budget\\cube_OLAP_budget\\BEntreprise_DM.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{0088D151-EFDB-A5EA-558D-9AC34257AE69}|cube_OLAP_budget\\cube_OLAP_budget.dwproj|solutionrelative:cube_OLAP_budget\\BEntreprise_DM.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 325,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BEntreprise_DM.cube [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\visual studio project\\cube_OLAP_budget\\cube_OLAP_budget\\BEntreprise_DM.cube",
+              "RelativeDocumentMoniker": "cube_OLAP_budget\\BEntreprise_DM.cube",
+              "ToolTip": "C:\\Users\\user\\Desktop\\visual studio project\\cube_OLAP_budget\\cube_OLAP_budget\\BEntreprise_DM.cube [Design]",
+              "RelativeToolTip": "cube_OLAP_budget\\BEntreprise_DM.cube [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-26T10:14:50.438Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
